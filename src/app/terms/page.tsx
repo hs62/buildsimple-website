@@ -209,8 +209,8 @@ export default function TermsPage() {
             <SectionHeading>11. Third-Party Services</SectionHeading>
             <P>
               The Services integrate with or embed third-party services (for
-              example, form and workflow processors and communication
-              providers). Your use of third-party services is
+              example, video hosted by YouTube, form and workflow processors,
+              and communication providers). Your use of third-party services is
               governed by their own terms and privacy policies, and we are not
               responsible for their practices.
             </P>
@@ -326,7 +326,9 @@ export default function TermsPage() {
                 within the Products. We use Google Analytics, loaded through
                 Google Tag Manager, to understand how visitors use the Site,
                 including whether they join the waitlist; it sets cookies and
-                processes this data under Google&rsquo;s privacy policy.
+                processes this data under Google&rsquo;s privacy policy. The
+                embedded YouTube player on the Site may also set cookies under
+                Google&rsquo;s privacy policy.
               </P>
               <P>
                 We do not collect government identifiers or sensitive personal
