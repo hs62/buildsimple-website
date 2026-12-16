@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 import { useEffect, useState } from "react";
 import ScrollProgress from "./ScrollProgress";
 
@@ -54,12 +53,12 @@ export default function Navbar() {
             </a>
           </div>
 
-          <Link
-            href="/#book-a-demo"
+          <a
+            href="#waitlist"
             className="bg-accent text-white px-5 py-2.5 rounded-lg hover:bg-accent-dark transition-colors font-semibold text-sm shadow-md shadow-accent/20"
           >
-            Book a demo
-          </Link>
+            Join the waitlist
+          </a>
         </div>
       </nav>
     </>

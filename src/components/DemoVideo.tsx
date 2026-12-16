@@ -2,7 +2,7 @@
 
 import { useRef, useState } from "react";
 
-const videoSrc = "/videos/book-a-demo.mp4";
+const videoSrc = "/videos/buildsimple-demo.mp4";
 
 export default function DemoVideo() {
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -36,7 +36,7 @@ export default function DemoVideo() {
       >
         <track
           kind="captions"
-          src="/videos/book-a-demo.vtt"
+          src="/videos/buildsimple-demo.vtt"
           srcLang="en"
           label="English"
         />

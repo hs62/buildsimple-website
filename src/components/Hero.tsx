@@ -33,10 +33,10 @@ export default function Hero() {
         <ScrollReveal variant="up" delay={4}>
           <div className="mt-8">
             <a
-              href="#book-a-demo"
+              href="#waitlist"
               className="inline-block bg-accent text-white px-8 py-3.5 rounded-lg hover:bg-accent-dark transition-colors font-semibold text-base shadow-lg shadow-accent/30"
             >
-              Book a demo
+              Join the waitlist
             </a>
           </div>
         </ScrollReveal>
