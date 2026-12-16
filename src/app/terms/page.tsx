@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 };
 
 const LAST_UPDATED = "July 18, 2026";
-const PRIVACY_LAST_UPDATED = "October 21, 2026";
+const PRIVACY_LAST_UPDATED = "December 16, 2026";
 const CONTACT_EMAIL = "harv@cerebrumsystems.ca";
 
 function SectionHeading({ children }: { children: React.ReactNode }) {
@@ -311,8 +311,8 @@ export default function TermsPage() {
                 <strong className="text-primary">
                   Information you give us.
                 </strong>{" "}
-                When you join the waitlist: name, email address, and
-                (optionally) company name. When you use the Products: account
+                When you book a demo, we collect your name, email address, and
+                optional company name. When you use the Products: account
                 details, and Customer Content you submit — project details, bid
                 information, quotes, documents, and contact information for
                 subcontractors and other third parties.
@@ -325,7 +325,7 @@ export default function TermsPage() {
                 type, device information, pages visited, and actions taken
                 within the Products. We use Google Analytics, loaded through
                 Google Tag Manager, to understand how visitors use the Site,
-                including whether they join the waitlist; it sets cookies and
+                including whether they book a demo. It sets cookies and
                 processes this data under Google&rsquo;s privacy policy.
               </P>
               <P>
@@ -338,7 +338,7 @@ export default function TermsPage() {
               <ul className="list-disc pl-6 mb-4 text-primary/70 leading-relaxed space-y-1.5">
                 <li>Provide, operate, and secure the Services</li>
                 <li>
-                  Contact you — early access, product updates, support, and
+                  Contact you about demos, early access, product updates, support, and
                   feedback requests
                 </li>
                 <li>
